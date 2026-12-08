@@ -29,8 +29,10 @@
     <link rel="apple-touch-icon" href="/pdf/apple-touch-icon.png" />
     <!-- applies saved theme / contrast / text size before the first paint -->
     <script src="./settings-init.js"></script>
+    <link rel="preload" href="./fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./appearance-fonts.css" />
     <title>Wypełnij formularz PDF — także formularze ZUS | PizuPDF</title>
-    <script type="module" crossorigin src="/pdf/assets/index-e2i6NXgz.js"></script>
+    <script type="module" crossorigin src="/pdf/assets/index-BhiLkrkj.js"></script>
     <link rel="modulepreload" crossorigin href="/pdf/assets/chunk-zsgVPwQN.js">
     <link rel="modulepreload" crossorigin href="/pdf/assets/preload-helper-CTXC5jDH.js">
     <link rel="modulepreload" crossorigin href="/pdf/assets/image-orientation-Am5N-sAW.js">
@@ -41,7 +43,7 @@
     <link rel="modulepreload" crossorigin href="/pdf/assets/routes-BdfYCH-W.js">
     <link rel="modulepreload" crossorigin href="/pdf/assets/pwa-Bo2xJLW3.js">
     <link rel="modulepreload" crossorigin href="/pdf/assets/tool-activity-y5BORXCY.js">
-    <link rel="stylesheet" crossorigin href="/pdf/assets/index-Dd7aFFxh.css">
+    <link rel="stylesheet" crossorigin href="/pdf/assets/index-BHPLviO0.css">
     <script type="application/ld+json" id="page-structured-data">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Wypełnij formularz PDF","description":"Wypełnij pola formularza PDF, także w formularzach ZUS do wypełnienia na komputerze: tekst, pola wyboru, opcje i listy. Polskie znaki, bez wysyłania pliku.","applicationCategory":"UtilitiesApplication","operatingSystem":"Dowolny — działa w przeglądarce","offers":{"@type":"Offer","price":0,"priceCurrency":"PLN"},"url":"https://pizu.pl/pdf/wypelnij-formularz-pdf/"},{"@type":"FAQPage","url":"https://pizu.pl/pdf/wypelnij-formularz-pdf/","mainEntity":[{"@type":"Question","name":"Dlaczego nie widzę pól do wypełnienia?","acceptedAnswer":{"@type":"Answer","text":"Nie każdy PDF zawiera interaktywne pola AcroForm. Do dopisania tekstu w zwykłym dokumencie użyj narzędzia Edytuj PDF. Dynamicznych formularzy XFA, których strony rysuje dopiero Adobe Reader, nie da się wypełnić w przeglądarce — narzędzie wyświetla wtedy komunikat."}},{"@type":"Question","name":"Czy wypełnię formularz z ZUS?","acceptedAnswer":{"@type":"Answer","text":"Tak, jeśli to formularz do wypełnienia na komputerze (np. Z-3 albo ZAS-53). To formularze XFA z Adobe LiveCycle: PizuPDF wypełnia ich pola i zapisuje je jako zwykły formularz PDF. Wyglądają tak samo, ale skrypty formularza z Adobe Reader, np. sprawdzanie poprawności pól, nie działają — dane sprawdź przed wysłaniem. Gdy formularz prosi o wielkie litery, wpisuj wielkimi."}},{"@type":"Question","name":"Co oznacza spłaszczenie pól?","acceptedAnswer":{"@type":"Answer","text":"Wartości stają się częścią wyglądu stron, a pola formularza zostają usunięte. Nie da się ich później edytować jako pól. Sprawdź podgląd przed zapisem."}},{"@type":"Question","name":"Czy obsługiwane są polskie znaki i wszystkie typy pól?","acceptedAnswer":{"@type":"Answer","text":"Polskie znaki w polach tekstowych i opcjach list są obsługiwane przez osadzoną czcionkę DejaVu Sans. Pola tylko do odczytu, pola tekstu sformatowanego, przyciski akcji i podpisy cyfrowe nie są edytowane. Formularz z nieobsługiwanymi polami można zapisać bez ich spłaszczenia."}},{"@type":"Question","name":"Czy wpisane dane trafiają na serwer?","acceptedAnswer":{"@type":"Answer","text":"Nie. Wypełnianie, podgląd i zapis odbywają się lokalnie na Twoim urządzeniu."}},{"@type":"Question","name":"Kiedy wysyłany jest raport błędu?","acceptedAnswer":{"@type":"Answer","text":"Tylko w wersji na stronie pizu.pl i tylko wtedy, gdy w narzędziu wystąpi błąd. Do naprawy trafia wtedy techniczny opis błędu (usługa Sentry, dane w Unii Europejskiej) — bez Twoich plików, ich nazw i adresu IP."}}]}]}</script>
   </head>
   <body>
